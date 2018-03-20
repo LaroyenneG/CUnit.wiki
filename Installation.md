@@ -1,2 +1,8 @@
 # How to install the library ?
- 
+
+## With the source files
+
+## With the dynamic library
+1. clone my project
+2. compile with cmake ``$ cmake CMakeLists.txt``
+3. add the .a file in your project with the header source file
