@@ -56,7 +56,7 @@ int main(void) {
 
 CUnit result :
                                 3 tests done
-                                1 tests failed
+                                1 test failed
                                 2 tests passed
 ```
 ## stderr file
