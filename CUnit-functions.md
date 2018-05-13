@@ -22,5 +22,15 @@ void ASSERT_EQUALS_REAL(long double e, long double a);
 
 ## Assert not equals fucntions
 ```C
+void ASSERT_NOT_EQUALS_INTEGER(long long e, long long a);
 
+void ASSERT_NOT_EQUALS(void* e1, void* e2, bool(*pFunction)(void *, void *));
+
+void ASSERT_NOT_EQUALS_POINTER(void* e, void* a);
+
+void ASSERT_NOT_EQUALS_REAL(long double e, long double a);
+
+void ASSERT_NOT_NULL(void* p);
+
+void ASSERT_NOT_EQUALS_STRING(const char* e, const char* a);
 ```
