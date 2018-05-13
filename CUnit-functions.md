@@ -34,3 +34,14 @@ void ASSERT_NOT_NULL(void* p);
 
 void ASSERT_NOT_EQUALS_STRING(const char* e, const char* a);
 ```
+
+# Usage functions
+
+```C
+void ASSERT_FAIL(); //triggers test failure
+
+void CUNIT_ADD_TEST_FUNCTION(void* func, const char* name);
+
+void CUNIT_RUN(); //run all tests
+
+```
