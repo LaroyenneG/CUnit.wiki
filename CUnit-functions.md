@@ -3,21 +3,21 @@
 ## Assert equals functions
 
 ```C
-ASSERT_TRUE(b)
+void ASSERT_TRUE(bool b);
 
-ASSERT_FALSE(b)
+void ASSERT_FALSE(bool b);
 
-ASSERT_EQUALS_INTEGER(e, a)
+void ASSERT_EQUALS_INTEGER(long long e, long long a);
 
-ASSERT_EQUALS_POINTER(e, a)
+void ASSERT_EQUALS_POINTER(void* e, void* a);
 
-ASSERT_EQUALS(e1, e2, func)
+void ASSERT_EQUALS(void* e1,void* e2, bool(*pFunction)(void *, void *));
 
-ASSERT_EQUALS_STRING(e, a)
+void ASSERT_EQUALS_STRING(const char* e, const char* a);
 
-ASSERT_NULL(p)
+void ASSERT_NULL(void* p);
 
-ASSERT_EQUALS_REAL(e, a)
+void ASSERT_EQUALS_REAL(long double e, long double a);
 ```
 
 ## Assert not equals fucntions
